@@ -2,6 +2,8 @@
 
 A practical demonstration of Git Bisect using a Python application with an intentionally introduced regression.
 
+Note: This readme was modified, there was supposed to be another readme too but I had git init inside the folder so i ended up using this readme as guide, the other was just part of the simulation of shop app.
+
 ## The problem
 
 Our application calculates the total price of a list of items. However, a change to the logging helper accidentally modifies the original list, causing the calculation to return an incorrect result.
