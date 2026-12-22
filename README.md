@@ -118,27 +118,3 @@ Instead of manually inspecting every change, we can systematically eliminate com
 **Explore the commit history, reproduce the bug, and try Git Bisect yourself!**
 
 
-
-
-
-
-
-
-
-```mermaid
-flowchart TD
-    A["1afcdcd<br/>Last known GOOD commit"] --> B["b7847dc<br/>Logging changes"]
-    B --> C["ba0a63f<br/>Format currency"]
-    C --> D["bbc82b5<br/>Use helper method"]
-    D --> E["ec3299d<br/>Current BAD commit"]
-
-    A:::good
-    B:::culprit
-    C:::bad
-    D:::bad
-    E:::bad
-
-    classDef good fill:#dcfce7,stroke:#16a34a,color:#14532d
-    classDef bad fill:#fee2e2,stroke:#dc2626,color:#991b1b
-    classDef culprit fill:#fef3c7,stroke:#d97706,color:#78350f
-```
